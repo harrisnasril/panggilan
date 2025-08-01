@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <title>Poster Panggilan Telefon</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #165c82;
+      margin: 0;
+      padding: 40px;
+      color: white;
+    }
+
+    .poster {
+      width: 700px;
+      background-color: #165c82;
+      border-radius: 10px;
+      padding: 30px;
+      margin: auto;
+      position: relative;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    }
+
+    .title {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+
+    .caller-section {
+      display: flex;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+
+    .caller-section img {
+      width: 180px;
+      height: auto;
+      border-radius: 10px;
+      margin-right: 20px;
+    }
+
+    .caller-info {
+      background: linear-gradient(to right, #000000, #b30000);
+      padding: 12px 16px;
+      border-radius: 8px;
+    }
+
+    .caller-info span {
+      display: block;
+      font-size: 18px;
+    }
+
+    .line-connect {
+      height: 2px;
+      width: 100%;
+      border-left: 2px dashed white;
+      margin: 20px 0;
+    }
+
+    .receiver-section {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .phone-icon {
+      background-color: white;
+      padding: 10px;
+      border-radius: 50%;
+    }
+
+    .phone-icon::before {
+      content: "📞";
+      font-size: 24px;
+      color: #165c82;
+    }
+
+    .receiver-section img {
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+    }
+
+    .receiver-info {
+      background: linear-gradient(to right, #000000, #b30000);
+      padding: 10px 14px;
+      border-radius: 8px;
+    }
+
+    .receiver-info span {
+      display: block;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="poster">
+    <div class="title">Panggilan Telefon</div>
+
+    <!-- Gambar dan Maklumat Pemanggil -->
+    <div class="caller-section">
+      <img src="gambar-pemanggil.jpg" alt="Gambar Pemanggil">
+      <div class="caller-info">
+        <span><strong>Muhamad Harris</strong></span>
+        <span>Pengasas Tinta Tular</span>
+      </div>
+    </div>
+
+    <!-- Gambar dan Maklumat Penerima -->
+    <div class="receiver-section">
+      <div class="phone-icon"></div>
+      <img src="gambar-penerima.jpg" alt="Gambar Penerima">
+      <div class="receiver-info">
+        <span><strong>Afiq Noordin</strong></span>
+        <span>CEO Cili Lado</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
